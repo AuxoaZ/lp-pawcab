@@ -84,6 +84,10 @@ export default function Footer() {
           <p className="text-[0.65rem] text-soft-white/40 tracking-wider">
             {footer.copyrightText || "© 2026 The PawCab. All rights reserved."}
           </p>
+          <p className="text-[0.65rem] text-soft-white/40 tracking-wider">
+            In collaboration with{" "}
+            <a href="https://vinbeeworks.com" target="_blank" rel="noopener noreferrer" className="hover:text-pawcab-gold transition-colors">Vinbee</a>
+          </p>
         </div>
       </div>
     </footer>
